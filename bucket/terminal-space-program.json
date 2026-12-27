@@ -1,12 +1,12 @@
 {
-    "version": "0.77.1",
+    "version": "0.77.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jasonfen/terminal-space-program/releases/download/v0.77.1/terminal-space-program-windows-amd64.zip",
+            "url": "https://github.com/jasonfen/terminal-space-program/releases/download/v0.77.2/terminal-space-program-windows-amd64.zip",
             "bin": [
                 "terminal-space-program.exe"
             ],
-            "hash": "10f1812202e732d6abdc7194b1ba2786cdd320c29945f47d2891f8ab78cdf2eb"
+            "hash": "f4892a5acb9d23131d3c2881491ae83607ee9394ef76f38f4e37f2082f84d2cc"
         }
     },
     "homepage": "https://github.com/jasonfen/terminal-space-program",
