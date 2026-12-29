@@ -1,15 +1,15 @@
 {
-    "version": "0.77.2",
+    "version": "1.0.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jasonfen/terminal-space-program/releases/download/v0.77.2/terminal-space-program-windows-amd64.zip",
+            "url": "https://github.com/jasonfen/terminal-space-program/releases/download/v1.0.0/terminal-space-program-windows-amd64.zip",
             "bin": [
                 "terminal-space-program.exe"
             ],
-            "hash": "f4892a5acb9d23131d3c2881491ae83607ee9394ef76f38f4e37f2082f84d2cc"
+            "hash": "8be91f4ae2fdfd2c8eb25b98811b9bf24e70f6e64733257952fbdff6d0ad7ff3"
         }
     },
     "homepage": "https://github.com/jasonfen/terminal-space-program",
-    "license": "MIT",
+    "license": "AGPL-3.0-only",
     "description": "Terminal-native orbital-mechanics rocket simulator (KSP in your terminal)"
 }
